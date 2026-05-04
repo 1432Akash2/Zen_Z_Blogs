@@ -1,0 +1,6 @@
+@Zen_Z_Blogs_HostAddress = http://localhost:5077
+
+GET {{Zen_Z_Blogs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
